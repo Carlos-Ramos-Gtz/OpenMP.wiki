@@ -1,7 +1,9 @@
 # OpenMP
 
-Hallo zusammen und herzlich willkommen! Hier ist mein erste Wiki...
+Este wiki tiene la intención de describir el desarrollo de aplicaciones con el uso de la herramienta OpenMP para la creación de hilos. Así, se desarrollarán procesos en paralelo y se ejecutarán en comparación con el respectivo programa que no ejecuta procesos en paralelo. 
 
-Hi everyone and welcome! Here is my first Wiki...
+El menú de navegación se encuentran los siguientes contenidos:
+* OpenMP Basics: muestra la manera de instalar y ejecutar OpenMP.
+* Multiplicación de Matrices: se desarrolla un programa que permita realizar la multiplicación de dos matrices.
+* Procesamiento de imágenes: se desea utilizar la herramienta para procesar las imágenes: blanco y negro e inversión.
 
-Hola a todos y bienvenidos! Aquí está mi primer Wiki...
