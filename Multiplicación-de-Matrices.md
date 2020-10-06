@@ -3,3 +3,6 @@ En esta sección se implementará un código en C. para realizar una multiplicac
 
 
 Se desea crear y llenar una matriz como se indica a continuación
+```
+d
+```
