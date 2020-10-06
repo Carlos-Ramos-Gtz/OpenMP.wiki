@@ -3,5 +3,57 @@ Herramientas usadas:
 * Windows 10
 * Editor de texto de su preferencia
 
+OpenMP es una herramienta del compilador, por lo que no es necesario instalarlo, pero sí habilitarlo. En la siguiente liga se observa la compatibilidad de OpenMP con cada compilador:
+[https://www.openmp.org/resources/openmp-compilers-tools/](https://www.openmp.org/resources/openmp-compilers-tools/)
 
-Usando la terminar (inicio->cmd) descargar gcc y openmp para procesamientos en paralelo.
+Ya que se verificó la compatibilidad, se debe verificar la funcionalidad del compilador. Para este caso se usará GCC.
+
+Verificar que exista en consola:
+
+```
+g++ -v
+```
+
+Se debe observar alguna versión del MinGW, también se debe verificar que dicha versión sea compatible con OpenMP.
+
+La paralelización puede ser aplicada de distintas formas, tal que los hilos ejecuten tareas con el mejor rendimiento posible. Los distintos métodos se observan en el paso cuatro del siguiente instructivo.
+
+
+Posteriormente, se puede comenzar a escribir el código.
+1. Incluir la librería adecuada
+```
+#include <omp.h>
+```
+
+2. Se define el número total de hilos a crear
+```
+#define NUM_THREADS 1
+```
+
+3. Se aplica el número total de hilos
+```
+omp_set_num_threads(NUM_THREADS);
+```
+
+4. Se utiliza uno o varios de paralelización dentro de las siguientes opciones
+> 1. Parallel
+```
+#pragma omp parallel{...}
+```
+> 2. Sections
+```
+#pragma omp sections{...}
+```
+> 3. For
+```
+#pragma omp for
+```
+
+
+Después de completar el programa, se compila y ejecuta el programa desde consola.
+
+Para poder compilar un código usando esta herramienta, los siguientes comandos en consola serán útiles:
+```
+gcc openmp_gcc.c -o openmp_gcc.exe -fopenmp
+openmp_gcc
+```
