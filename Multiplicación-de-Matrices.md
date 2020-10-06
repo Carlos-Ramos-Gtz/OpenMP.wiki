@@ -64,11 +64,9 @@ Dicho llenado de matrices ya toma en cuenta el método de _Unrolled and Jammed_
 ```
     for (i = 0; i < 100; i++)
         for (j = 0; j < 100; j+=2) {
-            //printf("%f , ", C[i][j]);
             fprintf(MatrixFileJammed, "%f ", C[i][j]);
             fprintf(MatrixFileJammed, "%f ", C[i][j+1]);
             if (j * 1 == 98) {
-                //  printf("\n");
                 fprintf(MatrixFileJammed, "\n", C[i][j]);
             }
         }
