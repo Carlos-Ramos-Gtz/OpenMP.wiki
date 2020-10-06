@@ -54,6 +54,6 @@ Después de completar el programa, se compila y ejecuta el programa desde consol
 
 Para poder compilar un código usando esta herramienta, los siguientes comandos en consola serán útiles:
 ```
-gcc openmp_gcc.c -o openmp_gcc.exe -fopenmp
-openmp_gcc
+gcc file_name.c -o exe_name.exe -fopenmp
+exe_name
 ```
