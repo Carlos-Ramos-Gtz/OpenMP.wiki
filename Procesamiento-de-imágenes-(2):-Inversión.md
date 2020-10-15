@@ -10,9 +10,9 @@ Consideraciones importantes:
 3. El formato de la imagen debe convertirse a ****.bmp****
 4. Si se desea utilizar otra imagen, favor de considerar los cambios en las dimensiones: alto y ancho.
 
-### Escala de grises
+### Resultados previos
 
-
+<a align="left"> <img src="https://user-images.githubusercontent.com/71909072/96179713-e87a3980-0ef6-11eb-9aa9-03e93e152ad1.png" width=30% url></a>
 
 ### Resultados
 
