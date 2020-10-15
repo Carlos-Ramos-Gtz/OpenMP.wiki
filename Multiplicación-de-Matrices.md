@@ -80,9 +80,9 @@ Dicho llenado de matrices ya toma en cuenta el método de _Unrolled and Jammed_
 ```
 
 ### Unrolled
-Se siguien los mismos pasos que se utilizaron para el método de _Unrolled and Jammed_, sin embargo, ahora buscamos implementar el nuevo método en el paso 3.
+Se siguien los mismos pasos que se utilizaron para el método de _Unrolled and Jammed_, sin embargo, ahora buscamos implementar el nuevo método en el paso 3 y 5.
 
-3. Implemetación del método _Unrolled_
+3.2 Implemetación del método _Unrolled_
 ```
 for (int i = 0; i < 100; i+=2) {
         for (int j = 0; j < 100; j++) {
@@ -95,7 +95,27 @@ for (int i = 0; i < 100; i+=2) {
         }
     }
 ```
+```
+    for (int i = 0; i < 100; i+=2) {
+        for (int j = 0; j < 100; j++) {
+            C[i][j] *= alpha;
+        for (int j = 0; j < 100; j++)
+            C[i+1][j] *= alpha;
+        }
+    }
+```
 
 ### Paralelización - Multithreading
-De acuerdo con lo visto en [la sección anterior](https://github.com/Carlos-Ramos-Gtz/OpenMP/wiki/OpenMP-Basics), se puede realizar la paralelización de la ejecución del programa.
-
+De acuerdo con lo visto en [la sección anterior](https://github.com/Carlos-Ramos-Gtz/OpenMP/wiki/OpenMP-Basics), se puede realizar la paralelización de la ejecución del programa haciendo uso del método **for**, por ejemplo, para el paso 5 de este tutorial:
+```
+#pragma omp parallel schedule(guided)
+{
+#pragma omp for
+    for (int i = 0; i < 100; i+=2) {
+        for (int j = 0; j < 100; j++) {
+            C[i][j] *= alpha;
+            C[i+1][j] *= alpha;
+        }
+    }
+}
+```
