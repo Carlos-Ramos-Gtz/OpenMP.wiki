@@ -5,5 +5,5 @@ Este wiki tiene la intención de describir el desarrollo de aplicaciones con el 
 El menú de navegación se encuentran los siguientes contenidos:
 * OpenMP Basics: muestra la manera de instalar y ejecutar OpenMP.
 * Multiplicación de Matrices: se desarrolla un programa que permita realizar la multiplicación de dos matrices.
-* Procesamiento de imágenes: se desea utilizar la herramienta para procesar las imágenes: blanco y negro e inversión.
+* Procesamiento de imágenes: se desea utilizar la herramienta para procesar las imágenes: blanco y negro, inversión y detección de bordes.
 
