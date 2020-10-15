@@ -10,6 +10,10 @@ Consideraciones importantes:
 3. El formato de la imagen debe convertirse a ****.bmp****
 4. Si se desea utilizar otra imagen, favor de considerar los cambios en las dimensiones: alto y ancho.
 
+### Inversión de imagen
+
+1. Considerar los pasos 1-6 de la transformación anterior para transformar la imagen a blanco y negro.
+
 ### Resultados previos
 
 <a align="left"> <img src="https://user-images.githubusercontent.com/71909072/96181843-3c3a5200-0efa-11eb-86fc-948e358bfe76.png" width=30% url></a>
