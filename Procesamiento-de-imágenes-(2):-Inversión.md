@@ -43,19 +43,22 @@ Consideraciones importantes:
 
 3. Se realiza el proceso de inversión dentro de la estructura de paralelización:
 ```
-   #pragma omp sections
+    #pragma omp sections
         {
-   #pragma omp section
+    #pragma omp section
             for (int i = 0; i < alto; i++) {
                 for (int j = 0; j < (ancho * 3); j += 3) {
-                    *(arr_out + (i * ((ancho * 3))/*+2 mario image*/) + j) = *(arr_in + (i * ((ancho * 3))) + (ancho * 3) - j);
-                    *(arr_out + (i * ((ancho * 3))) + j + 1) = *(arr_in + (i * ((ancho * 3))) + (ancho * 3) - j - 1);
-                    *(arr_out + (i * ((ancho * 3))) + j + 2) = *(arr_in + (i * ((ancho * 3))) + (ancho * 3) - j - 2);
+                    *(arr_out + (i * ((ancho * 3))/*+2*/) + j) = *(arr_in + (i * ((ancho * 3))/*+2*/) + (ancho * 3) - j);
+                    *(arr_out + (i * ((ancho * 3))/*+2*/) + j + 1) = *(arr_in + (i * ((ancho * 3))/*+2*/) + (ancho * 3) - j - 1);
+                    *(arr_out + (i * ((ancho * 3))/*+2*/) + j + 2) = *(arr_in + (i * ((ancho * 3))/*+2*/) + (ancho * 3) - j - 2);
                 }
             }
         }
     }
 ```
+> > En la transformación de la imagen es importante observar algunos puntos. Uno de ellos es el ajuste de tamaño (ancho) de la imagen de acuerdo a la imagen que se desee transformar. Este punto se observa comentado como /*+2*/. Algunas imágenes agregan márgenes vacíos sin que se vea reflejado en el tamaño de la imagen, por lo que en tales casos hay que agregar dicho desfase. Este desfase generalmente es de dos columnas y también afecta la variable _space_ del proyecto. La imagen utilizada para este proyecto no contiene este desfase. 
+> > > Explicación de la transformación: La lectura de "arr_in" no es secuencial, ya que se desea invertir la imagen, por lo que comenzaremos al final de cada fila y retrocederemos pixel por pixel hasta llegar a la columna 0. Una vez alcanzado este punto, se vuelve al último pixel pero ahora de la siguiente fila. Debido a que la salida se agrega secuencialmente, automáticamente estaremos invirtiendo la imagen.
+
 
 4. Se colocan los valores guardados en la imagen de salida.
 ```
