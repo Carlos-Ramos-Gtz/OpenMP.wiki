@@ -35,7 +35,7 @@ Posteriormente, se puede comenzar a escribir el código.
 omp_set_num_threads(NUM_THREADS);
 ```
 
-4. Se utiliza uno o varios de paralelización dentro de las siguientes opciones
+4. Se utiliza uno o varios métodos de paralelización dentro de las siguientes opciones
 > 1. Parallel
 ```
 #pragma omp parallel{...}
