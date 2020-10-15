@@ -12,7 +12,7 @@ Consideraciones importantes:
 
 ### Resultados previos
 
-<a align="left"> <img src="https://user-images.githubusercontent.com/71909072/96179713-e87a3980-0ef6-11eb-9aa9-03e93e152ad1.png" width=30% url></a>
+<a align="left"> <img src="https://user-images.githubusercontent.com/71909072/96181843-3c3a5200-0efa-11eb-86fc-948e358bfe76.png" width=30% url></a>
 
 ### Resultados
 
