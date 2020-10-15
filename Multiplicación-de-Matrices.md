@@ -5,9 +5,9 @@ En esta sección se implementará un código en C. para realizar una multiplicac
 ### Unrolled and Jammed
 1. Se declaran las librerías necesarias, y ya que los resultados se mostrarán en un archivo nuevo, se crea el apuntador de dicho archivo.
 ```
-#include <stdio.h>
-#include <omp.h>
-FILE* MatrixFileJammed;
+    #include <stdio.h>
+    #include <omp.h>
+    FILE* MatrixFileJammed;
 ```
 
 2. Se realiza la declaración de variables dentro del _main_ de acuerdo a las necesidades.
@@ -78,3 +78,21 @@ Dicho llenado de matrices ya toma en cuenta el método de _Unrolled and Jammed_
     printf("tomo (%lf) segundos \n", tiempo);
     fclose(MatrixFileJammed);
 ```
+
+### Unrolled
+Se siguien los mismos pasos que se utilizaron para el método de _Unrolled and Jammed_, sin embargo, ahora buscamos implementar el nuevo método en el paso 3.
+
+3. Implemetación del método _Unrolled_
+```
+for (int i = 0; i < 100; i+=2) {
+        for (int j = 0; j < 100; j++) {
+            mat[i][j] = j;
+            C[i][j] = 0;
+        for (int j = 0; j < 100; j++) {
+            mat[i + 1][j] = j;
+            C[i + 1][j] = 0;
+        }
+        }
+    }
+```
+
