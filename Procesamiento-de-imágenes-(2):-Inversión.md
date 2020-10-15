@@ -57,7 +57,17 @@ Consideraciones importantes:
     }
 ```
 
-4. Imprimir los 
+4. Se colocan los valores guardados en la imagen de salida.
+```
+    for (int i = 0; i < space; i++) {
+        fputc(*(arr_out + i), outputImage);
+    }
+
+    fclose(image);
+    fclose(outputImage);
+    return 0;
+```
+
 ### Resultados previos
 
 <a align="left"> <img src="https://user-images.githubusercontent.com/71909072/96181843-3c3a5200-0efa-11eb-86fc-948e358bfe76.png" width=30% url></a>
