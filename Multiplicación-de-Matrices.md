@@ -97,4 +97,5 @@ for (int i = 0; i < 100; i+=2) {
 ```
 
 ### Paralelización - Multithreading
-De acuerdo con lo visto en la sección anterior
+De acuerdo con lo visto en [la sección anterior](https://github.com/Carlos-Ramos-Gtz/OpenMP/wiki/OpenMP-Basics), se puede realizar la paralelización de la ejecución del programa.
+
