@@ -9,11 +9,10 @@ Imagen seleccionada:
 
 <a href="https://i0.wp.com/nypost.com/wp-content/uploads/sites/2/2019/09/tv-scooby-doo-2b.jpg?quality=80&strip=all&ssl=1" align="left"> <img src="https://i0.wp.com/nypost.com/wp-content/uploads/sites/2/2019/09/tv-scooby-doo-2b.jpg?quality=80&strip=all&ssl=1" width=30% url></a>
 
-Consideraciones:
-
-El formato de la imagen debe convertirse a ****.bmp****
-
-Si se desea utilizar otra imagen, favor de considerar los cambios en las dimensiones: alto y ancho.
+Consideraciones importantes:
+1. El código se encuentra en la sección de _<>Code_ de este proyecto bajo el nombre de _ImageGrises.c_.
+2. El formato de la imagen debe convertirse a ****.bmp****
+3. Si se desea utilizar otra imagen, favor de considerar los cambios en las dimensiones: alto y ancho.
 
 ### Escala de grises
 1. Declaración de librerías e hilos, ya que este método se llevará a cabo a través de Multithreading. 
