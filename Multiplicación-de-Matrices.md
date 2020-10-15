@@ -96,3 +96,5 @@ for (int i = 0; i < 100; i+=2) {
     }
 ```
 
+### Paralelización - Multithreading
+De acuerdo con lo visto en la sección anterior
