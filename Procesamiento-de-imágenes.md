@@ -3,6 +3,8 @@ El procesamiento de imágenes se dividirá en tres secciones:
 2. Inversión de imagen (espejo/flip horizontal).
 3. Detección de bordes con el operador de Sobel.
 
+En esta sección se analizará la primera transformación: escala de grises.
+
 Imagen seleccionada:
 
 <a href="https://i0.wp.com/nypost.com/wp-content/uploads/sites/2/2019/09/tv-scooby-doo-2b.jpg?quality=80&strip=all&ssl=1" align="left"> <img src="https://i0.wp.com/nypost.com/wp-content/uploads/sites/2/2019/09/tv-scooby-doo-2b.jpg?quality=80&strip=all&ssl=1" width=30% url></a>
