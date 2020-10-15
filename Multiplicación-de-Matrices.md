@@ -119,3 +119,14 @@ De acuerdo con lo visto en [la sección anterior](https://github.com/Carlos-Ramo
     }
 }
 ```
+
+### Resultados
+La siguiente tabla muestra los resultados arrojados por el programa que se encuentra en la sección _<>Code_ de este sitio web bajo el nombre "matriz_e_jammed.c". En este ejemplo se utiliza el método de _unrolled and jammed_ sin paralelización.
+
+|               | First column  | Second column | Third column | ... | Hundredth column |
+| ------------- | ------------- | ------------- | ------------ | --- | ---------------- |
+| First row     | 0.0000000000  | 9900.0000000  | 19800.000000 | ... | 980100.000000000 |
+| Second row    | 0.0000000000  | 9900.0000000  | 19800.000000 | ... | 980100.000000000 |
+|     ...       |      ...      |      ...      |     ...      | ... |       ...        |
+| Hundredth row | 0.0000000000  | 9900.0000000  | 19800.000000 | ... | 980100.000000000 |
+
