@@ -10,3 +10,4 @@ Imagen seleccionada:
 Si se desea utilizar otra imagen, favor de considerar los cambios en las dimensiones: alto y ancho.
 
 ### Escala de grises
+1. Declaración de librerías e hilos, ya que este método se llevará a cabo a través de Multithreading. 
