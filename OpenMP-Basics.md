@@ -3,7 +3,7 @@ Herramientas utilizadas para esta guía:
 * Windows 10
 * gcc version 6.3.0 (MinGW.org GCC-6.3.0-1)
 
-OpenMP es una herramienta del compilador, por lo que no es necesario instalarlo, pero sí habilitarlo. En la siguiente liga se observa la compatibilidad de OpenMP con cada compilador:
+OpenMP es una herramienta que ya se encuentra incluida en el compilador GCC, por lo que no es necesario instalarlo, pero sí habilitarlo. En la siguiente liga se observa la compatibilidad de OpenMP con cada compilador:
 [https://www.openmp.org/resources/openmp-compilers-tools/](https://www.openmp.org/resources/openmp-compilers-tools/)
 
 Ya que se verificó la compatibilidad, se debe verificar la funcionalidad del compilador. Para este caso se usará GCC.
