@@ -3,11 +3,12 @@ Herramientas utilizadas para esta guía:
 * Windows 10
 * gcc version 6.3.0 (MinGW.org GCC-6.3.0-1)
 
-Si aun no cuanta con el compilador GCC en su computadora, [esta liga](https://platzi.com/tutoriales/1469-algoritmos/1901-como-instalar-gcc-para-compilar-programas-en-c-desde-la-consola-en-windows/) lo puede guiar para instalar el compilador en el sistema operativo Windows.
+Si aun no cuanta con el compilador GCC en su computadora, [esta liga](https://platzi.com/tutoriales/1469-algoritmos/1901-como-instalar-gcc-para-compilar-programas-en-c-desde-la-consola-en-windows/) lo puede guiar para instalar el compilador en el sistema operativo Windows. 
 
 
-OpenMP es una herramienta que ya se encuentra incluida en el compilador GCC, por lo que no es necesario instalarlo, pero sí habilitarlo. En [esta liga](https://www.openmp.org/resources/openmp-compilers-tools/) se observa la compatibilidad de OpenMP con cada compilador.
-
+OpenMP es una herramienta que ya se encuentra incluida en el compilador GCC, por lo que se necesita instalar y habilitar. 
+1. En [esta liga](https://www.openmp.org/resources/openmp-compilers-tools/) se observa la compatibilidad de OpenMP con cada compilador.
+2. En [esta liga](http://ferestrepoca.github.io/paradigmas-de-programacion/paralela/tutoriales/openmp/index.html#instalacion) se puede observar una guía de instalación para OpenMP. Se requiere [IDE CodeBlocks](http://www.codeblocks.org/downloads/26) y [MinGW](https://sourceforge.net/projects/mingw/files/).
 Ya que se verificó la compatibilidad, se debe verificar la funcionalidad del compilador. Para este caso se usará GCC.
 
 Verificar que exista en consola:
