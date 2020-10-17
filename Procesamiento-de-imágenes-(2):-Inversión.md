@@ -34,7 +34,7 @@ Consideraciones importantes:
                 *(arr_in + i + 2) = pixel;
                 count += 3;
                 if (count == ancho * 3) {
-                    i += 2;
+                    /*i += 2;*/
                     count = 0;
                 }
             }
