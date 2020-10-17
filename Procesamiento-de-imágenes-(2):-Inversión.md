@@ -48,9 +48,9 @@ Consideraciones importantes:
     #pragma omp section
             for (int i = 0; i < alto; i++) {
                 for (int j = 0; j < (ancho * 3); j += 3) {
-                    *(arr_out + (i * ((ancho * 3))/*+2*/) + j) = *(arr_in + (i * ((ancho * 3))/*+2*/) + (ancho * 3) - j);
-                    *(arr_out + (i * ((ancho * 3))/*+2*/) + j + 1) = *(arr_in + (i * ((ancho * 3))/*+2*/) + (ancho * 3) - j - 1);
-                    *(arr_out + (i * ((ancho * 3))/*+2*/) + j + 2) = *(arr_in + (i * ((ancho * 3))/*+2*/) + (ancho * 3) - j - 2);
+                    *(arr_out + (i * ((ancho * 3)/*+2*/)) + j) = *(arr_in + (i * ((ancho * 3)/*+2*/)) + (ancho * 3) - j);
+                    *(arr_out + (i * ((ancho * 3)/*+2*/)) + j + 1) = *(arr_in + (i * ((ancho * 3)/*+2*/)) + (ancho * 3) - j - 1);
+                    *(arr_out + (i * ((ancho * 3)/*+2*/)) + j + 2) = *(arr_in + (i * ((ancho * 3)/*+2*/)) + (ancho * 3) - j - 2);
                 }
             }
         }
