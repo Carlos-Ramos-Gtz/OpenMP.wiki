@@ -56,7 +56,7 @@ Consideraciones importantes:
         }
     }
 ```
-> > En la transformación de la imagen es importante observar algunos puntos. Uno de ellos es el ajuste de tamaño (ancho) de la imagen de acuerdo a la imagen que se desee transformar. Este punto se observa comentado como /*+2*/. Algunas imágenes agregan márgenes vacíos sin que se vea reflejado en el tamaño de la imagen, por lo que en tales casos hay que agregar dicho desfase. Este desfase generalmente es de dos columnas y también afecta la variable _space_ del proyecto. La imagen utilizada para este proyecto no contiene este desfase. 
+> > En la transformación de la imagen es importante observar algunos puntos. Uno de ellos es el ajuste de tamaño (ancho) de la imagen de acuerdo a la imagen que se desee transformar. Este punto se observa comentado como /*+2*/. Algunas imágenes agregan márgenes vacíos sin que se vea reflejado en el tamaño de la imagen, por lo que en tales casos hay que agregar dicho desfase. Este desfase es generado porque las imágenes en formato .bmp requieren que el ancho de la imagen **sea forzosamente múltiplo de 4**. Esto también afecta la variable _space_ del proyecto. La imagen utilizada para este proyecto no contiene este desfase. 
 > > > Explicación de la transformación: La lectura de "arr_in" no es secuencial, ya que se desea invertir la imagen, por lo que la lectura de los pixeles comienza al final de cada fila y se retrocede pixel por pixel hasta llegar a la columna 0. Una vez alcanzado este punto, se vuelve al último pixel pero ahora de la siguiente fila. Debido a que la salida se agrega secuencialmente, automáticamente estaremos invirtiendo la imagen.
 
 
