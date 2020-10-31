@@ -14,13 +14,17 @@ En la sección de Issues se pueden encontrar todas las imágenes (no en tamaño 
 Aquí se muestra una de ellas para ejemplificación.
 
 **Imagen original**
+
 <a align="left"> <img src="https://user-images.githubusercontent.com/71909072/97769584-be796780-1af1-11eb-8450-9eadf55d325c.PNG" width=30% url></a>
 
 **Imagen a escala de grises**
+
 <a align="left"> <img src="https://user-images.githubusercontent.com/71909072/97770039-896f1400-1af5-11eb-9061-0bb2d9ca3e7b.PNG" width=30% url></a>
 
 **Imagen invertida**
+
 <a align="left"> <img src="https://user-images.githubusercontent.com/71909072/97770131-5e38f480-1af6-11eb-9da5-ffec48b8c8f1.PNG" width=30% url></a>
 
 **Imagen con Blur**
+
 <a align="left"> <img src="https://user-images.githubusercontent.com/71909072/97770220-f636de00-1af6-11eb-85ed-f20df0be9365.PNG" width=30% url></a>
