@@ -2,7 +2,7 @@ En esta sección se observará la presentación usada para demostrar los resulta
 
 **Slide 1**
 
-<a align="left"> <img src="https://user-images.githubusercontent.com/71909072/97770585-524f3180-1afa-11eb-8402-9832d3060a12.PNG" width=30% url></a>
+<a align="left"> <img src="https://user-images.githubusercontent.com/71909072/97770585-524f3180-1afa-11eb-8402-9832d3060a12.PNG" width=70% url></a>
 
 **Slide 2**
 
