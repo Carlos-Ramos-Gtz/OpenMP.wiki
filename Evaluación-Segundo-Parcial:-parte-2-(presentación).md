@@ -1,0 +1,1 @@
+En esta sección se observará la presentación usada para demostrar los resultados.
